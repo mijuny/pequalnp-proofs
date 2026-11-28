@@ -6881,41 +6881,41 @@ lemma mkP {R : List (ℕ × ℕ)} (hR : ∀ e ∈ R, Imp [] e.1 e.2) {z l : ℕ}
   imp_okE (e := (z, l)) (Q := pr R z) (Or.inl rfl) h (fun e he => hR e (List.mem_of_mem_filter he))
 lemma mkG {R : List (ℕ × ℕ)} (hR : ∀ e ∈ R, HasGrade 1 e) {z l : ℕ} (hp : Imp [] z l) (h : gradeTest 1 R (z, l) = true) : HasGrade 1 (z, l) :=
   checkedGrade (before := R) (e := (z, l)) hp (fun e he => by simpa [gradedRow] using hR e he) h
-def s5_0 : ℕ := 0x42108421084210842108421084210842108421084210842108421
-def s5_1 : ℕ := 0x84210842108421084210842108421084210842108421084210842
-def s5_2 : ℕ := 0x108421084210842108421084210842108421084210842108421084
-def s5_3 : ℕ := 0x210842108421084210842108421084210842108421084210842108
-def s5_4 : ℕ := 0x21084210842108421084210842108421084210842108421084210
-def m2_5 : List ℕ := [s5_0,s5_1,s5_2,s5_3,s5_4]
+def m2_1 : List ℕ := [FF]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma m2_5_cov : mFullN m2_5 = true := by decide +kernel
-def s7_0 : ℕ := 0x40810204081020408102040810204081020408102040810204081
-def s7_1 : ℕ := 0x81020408102040810204081020408102040810204081020408102
-def s7_2 : ℕ := 0x102040810204081020408102040810204081020408102040810204
-def s7_3 : ℕ := 0x204081020408102040810204081020408102040810204081020408
-def s7_4 : ℕ := 0x8102040810204081020408102040810204081020408102040810
-def s7_5 : ℕ := 0x10204081020408102040810204081020408102040810204081020
-def s7_6 : ℕ := 0x20408102040810204081020408102040810204081020408102040
-def m2_7 : List ℕ := [s7_0,s7_1,s7_2,s7_3,s7_4,s7_5,s7_6]
+lemma m2_1_cov : mFullN m2_1 = true := by decide +kernel
+def s3_0 : ℕ := 0x249249249249249249249249249249249249249249249249249249
+def s3_1 : ℕ := 0x92492492492492492492492492492492492492492492492492492
+def s3_2 : ℕ := 0x124924924924924924924924924924924924924924924924924924
+def m2_3 : List ℕ := [s3_0,s3_1,s3_2]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma m2_7_cov : mFullN m2_7 = true := by decide +kernel
-def s11_0 : ℕ := 0x20040080100200400801002004008010020040080100200400801
-def s11_1 : ℕ := 0x40080100200400801002004008010020040080100200400801002
-def s11_2 : ℕ := 0x80100200400801002004008010020040080100200400801002004
-def s11_3 : ℕ := 0x100200400801002004008010020040080100200400801002004008
-def s11_4 : ℕ := 0x200400801002004008010020040080100200400801002004008010
-def s11_5 : ℕ := 0x801002004008010020040080100200400801002004008010020
-def s11_6 : ℕ := 0x1002004008010020040080100200400801002004008010020040
-def s11_7 : ℕ := 0x2004008010020040080100200400801002004008010020040080
-def s11_8 : ℕ := 0x4008010020040080100200400801002004008010020040080100
-def s11_9 : ℕ := 0x8010020040080100200400801002004008010020040080100200
-def s11_10 : ℕ := 0x10020040080100200400801002004008010020040080100200400
-def m2_11 : List ℕ := [s11_0,s11_1,s11_2,s11_3,s11_4,s11_5,s11_6,s11_7,s11_8,s11_9,s11_10]
+lemma m2_3_cov : mFullN m2_3 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma m2_11_cov : mFullN m2_11 = true := by decide +kernel
+lemma p_23 : Imp [] 23 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_23 : HasGrade 1 (23,5) := mkG G5ok p_23 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_29 : Imp [] 29 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_29 : HasGrade 1 (29,5) := mkG G5ok p_29 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_46 : Imp [] 46 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_46 : HasGrade 1 (46,5) := mkG G5ok p_46 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_58 : Imp [] 58 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_58 : HasGrade 1 (58,5) := mkG G5ok p_58 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_85 : Imp [] 85 7 := mkP P5ok (by decide +kernel)
@@ -6924,20 +6924,62 @@ set_option maxHeartbeats 0 in
 lemma g_85 : HasGrade 1 (85,7) := mkG G5ok p_85 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
+lemma p_86 : Imp [] 86 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_86 : HasGrade 1 (86,5) := mkG G5ok p_86 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_92 : Imp [] 92 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_92 : HasGrade 1 (92,5) := mkG G5ok p_92 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_106 : Imp [] 106 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_106 : HasGrade 1 (106,5) := mkG G5ok p_106 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_142 : Imp [] 142 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_142 : HasGrade 1 (142,5) := mkG G5ok p_142 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_149 : Imp [] 149 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_149 : HasGrade 1 (149,5) := mkG G5ok p_149 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_154 : Imp [] 154 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_154 : HasGrade 1 (154,5) := mkG G5ok p_154 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 lemma p_170 : Imp [] 170 7 := mkP P5ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_170 : HasGrade 1 (170,7) := mkG G5ok p_170 (by decide +kernel)
-def P4 : List (ℕ × ℕ) := [(85,7),(170,7)]
-lemma P4ok : ∀ e ∈ P4, Imp [] e.1 e.2 := consFloor p_85 (consFloor p_170 (P5ok))
-def G4 : List (ℕ × ℕ) := [(85,7),(170,7)]
-lemma G4ok : ∀ e ∈ G4, HasGrade 1 e := consGrade g_85 (consGrade g_170 (G5ok))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_7 : Imp [] 7 6 := mkP P4ok (by decide +kernel)
+lemma p_202 : Imp [] 202 5 := mkP P5ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g_7 : HasGrade 1 (7,6) := mkG G4ok p_7 (by decide +kernel)
+lemma g_202 : HasGrade 1 (202,5) := mkG G5ok p_202 (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma p_212 : Imp [] 212 5 := mkP P5ok (by decide +kernel)
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma g_212 : HasGrade 1 (212,5) := mkG G5ok p_212 (by decide +kernel)
+def P4 : List (ℕ × ℕ) := [(23,5),(29,5),(46,5),(58,5),(85,7),(86,5),(92,5),(106,5),(142,5),(149,5),(154,5),(170,7),(202,5),(212,5)]
+lemma P4ok : ∀ e ∈ P4, Imp [] e.1 e.2 := consFloor p_23 (consFloor p_29 (consFloor p_46 (consFloor p_58 (consFloor p_85 (consFloor p_86 (consFloor p_92 (consFloor p_106 (consFloor p_142 (consFloor p_149 (consFloor p_154 (consFloor p_170 (consFloor p_202 (consFloor p_212 (P5ok))))))))))))))
+def G4 : List (ℕ × ℕ) := [(23,5),(29,5),(46,5),(58,5),(85,7),(86,5),(92,5),(106,5),(142,5),(149,5),(154,5),(170,7),(202,5),(212,5)]
+lemma G4ok : ∀ e ∈ G4, HasGrade 1 e := consGrade g_23 (consGrade g_29 (consGrade g_46 (consGrade g_58 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_106 (consGrade g_142 (consGrade g_149 (consGrade g_154 (consGrade g_170 (consGrade g_202 (consGrade g_212 (G5ok))))))))))))))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_11 : Imp [] 11 7 := mkP P4ok (by decide +kernel)
@@ -6946,22 +6988,10 @@ set_option maxHeartbeats 0 in
 lemma g_11 : HasGrade 1 (11,7) := mkG G4ok p_11 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_13 : Imp [] 13 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_13 : HasGrade 1 (13,6) := mkG G4ok p_13 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_14 : Imp [] 14 6 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_14 : HasGrade 1 (14,6) := mkG G4ok p_14 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_19 : Imp [] 19 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_19 : HasGrade 1 (19,6) := mkG G4ok p_19 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_21 : Imp [] 21 8 := mkP P4ok (by decide +kernel)
@@ -6976,12 +7006,6 @@ set_option maxHeartbeats 0 in
 lemma g_22 : HasGrade 1 (22,6) := mkG G4ok p_22 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_25 : Imp [] 25 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_25 : HasGrade 1 (25,6) := mkG G4ok p_25 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_26 : Imp [] 26 6 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -6994,64 +7018,16 @@ set_option maxHeartbeats 0 in
 lemma g_28 : HasGrade 1 (28,6) := mkG G4ok p_28 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_35 : Imp [] 35 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_35 : HasGrade 1 (35,6) := mkG G4ok p_35 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_37 : Imp [] 37 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_37 : HasGrade 1 (37,6) := mkG G4ok p_37 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_38 : Imp [] 38 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_38 : HasGrade 1 (38,6) := mkG G4ok p_38 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_41 : Imp [] 41 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_41 : HasGrade 1 (41,6) := mkG G4ok p_41 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_42 : Imp [] 42 8 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_42 : HasGrade 1 (42,8) := mkG G4ok p_42 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_44 : Imp [] 44 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_44 : HasGrade 1 (44,6) := mkG G4ok p_44 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_49 : Imp [] 49 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_49 : HasGrade 1 (49,6) := mkG G4ok p_49 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_50 : Imp [] 50 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_50 : HasGrade 1 (50,6) := mkG G4ok p_50 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_52 : Imp [] 52 7 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_52 : HasGrade 1 (52,7) := mkG G4ok p_52 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_56 : Imp [] 56 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_56 : HasGrade 1 (56,6) := mkG G4ok p_56 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_67 : Imp [] 67 8 := mkP P4ok (by decide +kernel)
@@ -7066,12 +7042,6 @@ set_option maxHeartbeats 0 in
 lemma g_69 : HasGrade 1 (69,8) := mkG G4ok p_69 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_70 : Imp [] 70 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_70 : HasGrade 1 (70,6) := mkG G4ok p_70 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_73 : Imp [] 73 8 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -7084,34 +7054,16 @@ set_option maxHeartbeats 0 in
 lemma g_74 : HasGrade 1 (74,6) := mkG G4ok p_74 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_76 : Imp [] 76 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_76 : HasGrade 1 (76,6) := mkG G4ok p_76 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_81 : Imp [] 81 8 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_81 : HasGrade 1 (81,8) := mkG G4ok p_81 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_82 : Imp [] 82 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_82 : HasGrade 1 (82,6) := mkG G4ok p_82 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_84 : Imp [] 84 8 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_84 : HasGrade 1 (84,8) := mkG G4ok p_84 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_88 : Imp [] 88 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_88 : HasGrade 1 (88,6) := mkG G4ok p_88 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_97 : Imp [] 97 8 := mkP P4ok (by decide +kernel)
@@ -7156,12 +7108,6 @@ set_option maxHeartbeats 0 in
 lemma g_133 : HasGrade 1 (133,7) := mkG G4ok p_133 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_134 : Imp [] 134 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_134 : HasGrade 1 (134,6) := mkG G4ok p_134 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_137 : Imp [] 137 7 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -7174,34 +7120,16 @@ set_option maxHeartbeats 0 in
 lemma g_138 : HasGrade 1 (138,8) := mkG G4ok p_138 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_140 : Imp [] 140 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_140 : HasGrade 1 (140,6) := mkG G4ok p_140 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_145 : Imp [] 145 7 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_145 : HasGrade 1 (145,7) := mkG G4ok p_145 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_146 : Imp [] 146 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_146 : HasGrade 1 (146,6) := mkG G4ok p_146 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_148 : Imp [] 148 6 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_148 : HasGrade 1 (148,6) := mkG G4ok p_148 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_152 : Imp [] 152 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_152 : HasGrade 1 (152,6) := mkG G4ok p_152 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_161 : Imp [] 161 8 := mkP P4ok (by decide +kernel)
@@ -7234,12 +7162,6 @@ set_option maxHeartbeats 0 in
 lemma g_176 : HasGrade 1 (176,8) := mkG G4ok p_176 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_193 : Imp [] 193 6 := mkP P4ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_193 : HasGrade 1 (193,6) := mkG G4ok p_193 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_194 : Imp [] 194 7 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -7262,106 +7184,16 @@ lemma p_208 : Imp [] 208 7 := mkP P4ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_208 : HasGrade 1 (208,7) := mkG G4ok p_208 (by decide +kernel)
+def P3 : List (ℕ × ℕ) := [(11,7),(14,6),(21,8),(22,6),(26,6),(28,6),(42,8),(52,7),(67,8),(69,8),(73,8),(74,6),(81,8),(84,8),(97,8),(98,7),(100,7),(104,7),(112,7),(131,7),(133,7),(137,7),(138,8),(145,7),(148,6),(161,8),(162,8),(164,8),(168,8),(176,8),(194,7),(196,7),(200,7),(208,7)] ++ P4
+lemma P3ok : ∀ e ∈ P3, Imp [] e.1 e.2 := consFloor p_11 (consFloor p_14 (consFloor p_21 (consFloor p_22 (consFloor p_26 (consFloor p_28 (consFloor p_42 (consFloor p_52 (consFloor p_67 (consFloor p_69 (consFloor p_73 (consFloor p_74 (consFloor p_81 (consFloor p_84 (consFloor p_97 (consFloor p_98 (consFloor p_100 (consFloor p_104 (consFloor p_112 (consFloor p_131 (consFloor p_133 (consFloor p_137 (consFloor p_138 (consFloor p_145 (consFloor p_148 (consFloor p_161 (consFloor p_162 (consFloor p_164 (consFloor p_168 (consFloor p_176 (consFloor p_194 (consFloor p_196 (consFloor p_200 (consFloor p_208 (P4ok))))))))))))))))))))))))))))))))))
+def G3 : List (ℕ × ℕ) := [(11,7),(14,6),(21,8),(22,6),(26,6),(28,6),(42,8),(52,7),(67,8),(69,8),(73,8),(74,6),(81,8),(84,8),(97,8),(98,7),(100,7),(104,7),(112,7),(131,7),(133,7),(137,7),(138,8),(145,7),(148,6),(161,8),(162,8),(164,8),(168,8),(176,8),(194,7),(196,7),(200,7),(208,7)] ++ G4
+lemma G3ok : ∀ e ∈ G3, HasGrade 1 e := consGrade g_11 (consGrade g_14 (consGrade g_21 (consGrade g_22 (consGrade g_26 (consGrade g_28 (consGrade g_42 (consGrade g_52 (consGrade g_67 (consGrade g_69 (consGrade g_73 (consGrade g_74 (consGrade g_81 (consGrade g_84 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_131 (consGrade g_133 (consGrade g_137 (consGrade g_138 (consGrade g_145 (consGrade g_148 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (G4ok))))))))))))))))))))))))))))))))))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_224 : Imp [] 224 6 := mkP P4ok (by decide +kernel)
+lemma p_6 : Imp [] 6 10 := mkP P3ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g_224 : HasGrade 1 (224,6) := mkG G4ok p_224 (by decide +kernel)
-def P3 : List (ℕ × ℕ) := [(7,6),(11,7),(13,6),(14,6),(19,6),(21,8),(22,6),(25,6),(26,6),(28,6),(35,6),(37,6),(38,6),(41,6),(42,8),(44,6),(49,6),(50,6),(52,7),(56,6),(67,8),(69,8),(70,6),(73,8),(74,6),(76,6),(81,8),(82,6),(84,8),(88,6),(97,8),(98,7),(100,7),(104,7),(112,7),(131,7),(133,7),(134,6),(137,7),(138,8),(140,6),(145,7),(146,6),(148,6),(152,6),(161,8),(162,8),(164,8),(168,8),(176,8),(193,6),(194,7),(196,7),(200,7),(208,7),(224,6)] ++ P4
-lemma P3ok : ∀ e ∈ P3, Imp [] e.1 e.2 := consFloor p_7 (consFloor p_11 (consFloor p_13 (consFloor p_14 (consFloor p_19 (consFloor p_21 (consFloor p_22 (consFloor p_25 (consFloor p_26 (consFloor p_28 (consFloor p_35 (consFloor p_37 (consFloor p_38 (consFloor p_41 (consFloor p_42 (consFloor p_44 (consFloor p_49 (consFloor p_50 (consFloor p_52 (consFloor p_56 (consFloor p_67 (consFloor p_69 (consFloor p_70 (consFloor p_73 (consFloor p_74 (consFloor p_76 (consFloor p_81 (consFloor p_82 (consFloor p_84 (consFloor p_88 (consFloor p_97 (consFloor p_98 (consFloor p_100 (consFloor p_104 (consFloor p_112 (consFloor p_131 (consFloor p_133 (consFloor p_134 (consFloor p_137 (consFloor p_138 (consFloor p_140 (consFloor p_145 (consFloor p_146 (consFloor p_148 (consFloor p_152 (consFloor p_161 (consFloor p_162 (consFloor p_164 (consFloor p_168 (consFloor p_176 (consFloor p_193 (consFloor p_194 (consFloor p_196 (consFloor p_200 (consFloor p_208 (consFloor p_224 (P4ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))
-def G3 : List (ℕ × ℕ) := [(7,6),(11,7),(13,6),(14,6),(19,6),(21,8),(22,6),(25,6),(26,6),(28,6),(35,6),(37,6),(38,6),(41,6),(42,8),(44,6),(49,6),(50,6),(52,7),(56,6),(67,8),(69,8),(70,6),(73,8),(74,6),(76,6),(81,8),(82,6),(84,8),(88,6),(97,8),(98,7),(100,7),(104,7),(112,7),(131,7),(133,7),(134,6),(137,7),(138,8),(140,6),(145,7),(146,6),(148,6),(152,6),(161,8),(162,8),(164,8),(168,8),(176,8),(193,6),(194,7),(196,7),(200,7),(208,7),(224,6)] ++ G4
-lemma G3ok : ∀ e ∈ G3, HasGrade 1 e := consGrade g_7 (consGrade g_11 (consGrade g_13 (consGrade g_14 (consGrade g_19 (consGrade g_21 (consGrade g_22 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_35 (consGrade g_37 (consGrade g_38 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_67 (consGrade g_69 (consGrade g_70 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_131 (consGrade g_133 (consGrade g_134 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (G4ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_3 : Imp [] 3 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_3 : HasGrade 1 (3,9) := mkG G3ok p_3 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_5 : Imp [] 5 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_5 : HasGrade 1 (5,9) := mkG G3ok p_5 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_9 : Imp [] 9 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_9 : HasGrade 1 (9,9) := mkG G3ok p_9 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_10 : Imp [] 10 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_10 : HasGrade 1 (10,9) := mkG G3ok p_10 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_17 : Imp [] 17 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_17 : HasGrade 1 (17,9) := mkG G3ok p_17 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_20 : Imp [] 20 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_20 : HasGrade 1 (20,9) := mkG G3ok p_20 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_33 : Imp [] 33 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_33 : HasGrade 1 (33,9) := mkG G3ok p_33 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_34 : Imp [] 34 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_34 : HasGrade 1 (34,9) := mkG G3ok p_34 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_36 : Imp [] 36 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_36 : HasGrade 1 (36,9) := mkG G3ok p_36 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_40 : Imp [] 40 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_40 : HasGrade 1 (40,9) := mkG G3ok p_40 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_48 : Imp [] 48 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_48 : HasGrade 1 (48,9) := mkG G3ok p_48 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_66 : Imp [] 66 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_66 : HasGrade 1 (66,9) := mkG G3ok p_66 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_68 : Imp [] 68 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_68 : HasGrade 1 (68,9) := mkG G3ok p_68 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_72 : Imp [] 72 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_72 : HasGrade 1 (72,9) := mkG G3ok p_72 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_80 : Imp [] 80 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_80 : HasGrade 1 (80,9) := mkG G3ok p_80 (by decide +kernel)
+lemma g_6 : HasGrade 1 (6,10) := mkG G3ok p_6 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_96 : Imp [] 96 10 := mkP P3ok (by decide +kernel)
@@ -7370,85 +7202,14 @@ set_option maxHeartbeats 0 in
 lemma g_96 : HasGrade 1 (96,10) := mkG G3ok p_96 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_130 : Imp [] 130 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_130 : HasGrade 1 (130,9) := mkG G3ok p_130 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_132 : Imp [] 132 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_132 : HasGrade 1 (132,9) := mkG G3ok p_132 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_136 : Imp [] 136 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_136 : HasGrade 1 (136,9) := mkG G3ok p_136 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p_144 : Imp [] 144 9 := mkP P3ok (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_144 : HasGrade 1 (144,9) := mkG G3ok p_144 (by decide +kernel)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_192 : Imp [] 192 10 := mkP P3ok (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_192 : HasGrade 1 (192,10) := mkG G3ok p_192 (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p_6 : Imp [] 6 10 := mkP P3ok (by decide +kernel)
-def ctx_g6 : CtxD := ⟨0x39e66a3f866a38f339a8cbce66a00000035e73a50000001a000000f39da0e000000000000001ce66a35068bec945f548df4c8000000001a051f548be99000000001f49b010bd99000001ec980c00000f54c00000000000000000000000000000000000000000000000000000000000000000000000000,0x1cf3351fc3351c799cd465e73350000001af39d28000000d00000079ced07000000000000000e73351a8345f64a2faa46fa64000000000d028faa45f4c800000000fa4d8085ecc800000f64c06000007aa60000000000000000000000000000000000000000000000000000000000000000000000000039e66a3f866a38f339a8cbce66a00000035e73a50000001a000000f39da0e000000000000001ce66a35068bec945f548df4c8000000001a051f548be99000000001f49b010bd99000001ec980c00000f54c00000000000303030303030303030303030303030303030303030303030303030303030303,0x21084210,0x2739ce73,0,[⟨0x1cf3351fc3351c0000000000000000000000000000000000000000000000000000000000000000000128305c0002e0004e0000000000000000c0001800000000000c0000001800000000c000000000060000000000000000000000000000000000000000000000000000000000000000000000000000039e0003f800038f0000003c000000000021e000000000010000000f0000080000000000000000e00035068bec945f548df4c80000000000000000000000000000000000000000000000000000000000000000000000000303030303030303030303030303030300000000000000000000000000000000,0x2000000,0x0,0x2000000,3⟩,⟨0x1cf33500000000799cd464000000000000000000000000000000000000000000000000000000000001a8201200009000090000000000009020b0001600000000000b0000001400000000a000000000050000000000000000000000000000000000000000000000000000000000000000000000000000039064020064000833900c80e40000000000072000000000800000003900040000000000000010064035060000000000000000000000001a051f548be99000000001f498000000000000000000000000000000000000000303030303030303000000000000000003030303030303030000000000000000,0x100000,0x0,0x100000,3⟩,⟨0x1fc33500000000000000000000000000000000000000000079ced00000000000000000e000000010480402402064040000000000000040204808000000000404800048080000004048020000020240000000000000000000000000000000000000000000000000000000000000000000000000001004a35004a00002128080044a0000000400225000000020000002119a00000000000000001c004a000608000040000c0000000000000004000008000000000001f4980108000000001ec980c00000f54c00000000000202020202020202020202020202020202020202020202020202020202020202,0x1,0x0,0x1,3⟩,⟨0x799cd401e73350000001a000000000000000000000000000000000000000000000008004034000180001800000000000d02028000500000000000280100806800000003400000000018000000000000000000000000000000000000000000000000000000000000000000000000000020802818002820c320a0030826800000035001a000000000000000800d0020000000000000008802830008bec900000000000000000001a040000000000000000000003010bd99000001ec980000000000000000000000303030300000000030303030000000003030303000000000303030300000000,0x8000,0x0,0x8000,3⟩,⟨0x1e733500000000f39d28000000d000000000000000000000000000000000000040120200a8000a0000000000040080a8001400000000000a018080240000000120004000000a800000000000000000000000000000000000000000000000000000000000000000000000000010440206040210221008828c24200000000c61050000001a0000004200a000000000000000004440204008000045f548000000000000018011f54800000000000000003010000000000000000c00000f54c00000000000303000003030000030300000303000003030000030300000303000003030000,0x400,0x0,0x400,3⟩,⟨0xf39d28000000000000079ced07000000000000000000000000000242002202026000000000000080220404c0000000000240800404c0000000240060000002200000000000000000000000000000000000000000000000000000000000000000000000000008222001822008110880404222000000010a518400000000000000318c80e00000000000000002220010000000400000df4c800000000020100000be990000000000003000bd9900000000000c00000000000000000000300030003000300030003000300030003000300030003000300030003000300,0x20,0x0,0x20,3⟩]⟩
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma ctx_g6_ok : ctxBeq ctx_g6 (BinarySearch.mkCtxD [] (pr G3 6) 6 10 1) = true := by decide +kernel
-noncomputable def fg6 (h p : ℕ) : Bool := BinarySearch.chkFastD ctx_g6 10 1 h p
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g6_0_f : fg6 0x0 1 = false := by decide +kernel
-lemma g6_0 : BinarySearch.chk [] (pr G3 6) 6 10 1 0x0 1 = false := BinarySearch.chk_of_chkFastD ctx_g6_ok g6_0_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g6_1_f : fg6 0x3fbffbffffffefefbfbbfbfffffffefeffffffeffefffaffffffbf 0 = false := by decide +kernel
-lemma g6_1 : BinarySearch.chk [] (pr G3 6) 6 10 1 0x3fbffbffffffefefbfbbfbfffffffefeffffffeffefffaffffffbf 0 = false := BinarySearch.chk_of_chkFastD ctx_g6_ok g6_1_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g6_2_f : fg6 0x1000500000040 0 = false := by decide +kernel
-lemma g6_2 : BinarySearch.chk [] (pr G3 6) 6 10 1 0x1000500000040 0 = false := BinarySearch.chk_of_chkFastD ctx_g6_ok g6_2_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g6_3_f : fg6 0x400000001010000001000000000000000 0 = false := by decide +kernel
-lemma g6_3 : BinarySearch.chk [] (pr G3 6) 6 10 1 0x400000001010000001000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g6_ok g6_3_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g6_4_f : fg6 0x1040440000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g6_4 : BinarySearch.chk [] (pr G3 6) 6 10 1 0x1040440000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g6_ok g6_4_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g6_5_f : fg6 0x4004000000100000000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g6_5 : BinarySearch.chk [] (pr G3 6) 6 10 1 0x4004000000100000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g6_ok g6_5_f
-def gCs6 : List (ℕ × ℕ) := [(0x0,1),(0x3fbffbffffffefefbfbbfbfffffffefeffffffeffefffaffffffbf,0),(0x1000500000040,0),(0x400000001010000001000000000000000,0),(0x1040440000000000000000000000000000000000,0),(0x4004000000100000000000000000000000000000000000000000,0)]
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma gCv6 : mFull gCs6 = true := by decide +kernel
-lemma gAl6 : ∀ p ∈ gCs6, BinarySearch.chk [] (pr G3 6) 6 10 1 p.1 p.2 = false := by
-  intro p hp; simp only [gCs6, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl|rfl
-  · exact g6_0
-  · exact g6_1
-  · exact g6_2
-  · exact g6_3
-  · exact g6_4
-  · exact g6_5
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g_6 : HasGrade 1 (6,10) := gradeFromFloor (t := 1) p_6 (by decide +kernel) (by decide +kernel) fun S sw hl => BinarySearch.rejectMinimum (Q := pr G3 6) (L := 11) (by decide +kernel) (by decide) (by decide) (fun e he => G3ok e (List.mem_of_mem_filter he)) sw hl p_6 gCs6 gCv6 gAl6
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
 lemma p_65 : Imp [] 65 11 := mkP P3ok (by decide +kernel)
-def ctx_g65 : CtxD := ⟨0x3e00000003f03b53f03d539f81da9f81dc94fc0ed4000000b7e076c50000002c0f8350000a0bf5505faa05f6a0bed02fac00000000000000000000000036c607ed601fac00036187ed00001801f6c00000000000000000000000000000000000000000000000000000000000000000000,0x1f00000001f81da9f81ea9cfc0ed4fc0ee4a7e076a0000005bf03b628000001607c1a8000505faa82fd502fb505f6817d60000000000000000000000001b6303f6b00fd60001b0c3f680000c00fb6000000000000000000000000000000000000000000000000000000000000000000000000000000003e00000003f03b53f03d539f81da9f81dc94fc0ed4000000b7e076c50000002c0f8350000a0bf5505faa05f6a0bed02fac00000000000000000000000036c607ed601fac00036187ed00001801f6c00000000000000000000555555555555555500000000000000005555555555555555,0x421084210,0x4e9294a52,0,[⟨0x1f00000000000000000000000000000000000000000000000000000000000000000000000004000020000200004000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003e00000003f00003f000021f80001f800010fc000000000087e00004000000200f8000000a0bf5505faa05f6a0bed02fac0000000000000000000000000000000000000000000000000000000000000000000000000000000555555555555555500000000000000000000000000000000,0x2000000,0x0,0x2000000,3⟩,⟨0x1f81da9f81ea9c00000000000000000000000000000000000000000000000000501c0000c0000c0001800060000000000000000000000000013420380200e00000000030000000000c00000000000000000000000000000000000000000000000000000000000000000000000000000000002000000003003b03003d039001c01001c000800e000000002400700000000008080300000a0bf50000000000000000000000000000000000000000000036c607ed601fac00000000000000000000000000000000000000000555555550000000000000000000000005555555500000000,0x100000,0x0,0x100000,3⟩,⟨0x1f81da80000000fc0ed4fc0ee4a000000000000000000000000000000000000040130280b8000b000160005800000000000000000000000001a60026000098000013082e000000000b000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000028038408020400c011a0c011c144000c0000000020006010000000004004000080000505fa80000000000000000000000000000000000000036c0000000000000036187ed0000000000000000000000000000000555500005555000000000000000000005555000055550000,0x40008000,0x0,0x40008000,3⟩,⟨0x1f81ea8000000000000007e076a00000003f03b62800000000000000001008a0004510049100960025000000000000000000000000001030112300450000080411600000c0049000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000020104220344001001201000c042808d000000000c026850000000001004000020000000002000020bed000000000000000000000000000000606000060000000030187ed0000180000000000000000000000000505050505050505000000000000000005050505050505050,0x40000020,0x0,0x40000020,3⟩,⟨0xfc0ed400000007e076a000000580000000000000000000000000028200241002a0005000140000000000000000000000000080100540001400001a00090000008002a00000000000000000000000000000000000000000000000000000000000000000000000000000000008000000004022104018110a019882009080300c94000000b10040c0000000040202100000000040000205f68000000000000000000000000000000000300607ed000000000360000000001801f6c00000000000000000000550055005500550000000000000000005500550055005500,0x400,0x0,0x400,3⟩,⟨0xfc0ee4000000000000003f03b6000000016000000000000120801100011100240009400000000000000000000000000200022100094000010c044000004001140000000000000000000000000000000000000000000000000000000000000000000000000000000002000000001009101005108080488881588004021400000010a034c00000002c0081100000000010000000002000002fac00000000000000000000000000c00000601fac000061800000001801f6c00000000000000000000444444444444444400000000000000004444444444444444,0x1,0x0,0x1,3⟩]⟩
+def ctx_g65 : CtxD := ⟨0x3e00000003f03b53f03d539f81da9f81dc94fc0ed4000000b7e076c50000002c0f8350000a0bf5505faa05f6a0bed02fac00000000000000000000000036c607ed601fac00036187ed00001801f6c00000000000000000000000000000000000000000000000000000000000000000000,0x1f00000001f81da9f81ea9cfc0ed4fc0ee4a7e076a0000005bf03b628000001607c1a8000505faa82fd502fb505f6817d60000000000000000000000001b6303f6b00fd60001b0c3f680000c00fb6000000000000000000000000000000000000000000000000000000000000000000000000000000003e00000003f03b53f03d539f81da9f81dc94fc0ed4000000b7e076c50000002c0f8350000a0bf5505faa05f6a0bed02fac00000000000000000000000036c607ed601fac00036187ed00001801f6c00000000000000000000555555555555555500000000000000005555555555555555,0x21084210,0x27294a52,0,[⟨0x1f00000000000000000000000000000000000000000000000000000000000000000000000004000020000200004000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003e00000003f00003f000021f80001f800010fc000000000087e00004000000200f8000000a0bf5505faa05f6a0bed02fac0000000000000000000000000000000000000000000000000000000000000000000000000000000555555555555555500000000000000000000000000000000,0x0,0x0,0x0,3⟩,⟨0x1f81da9f81ea9c00000000000000000000000000000000000000000000000000501c0000c0000c0001800060000000000000000000000000013420380200e00000000030000000000c00000000000000000000000000000000000000000000000000000000000000000000000000000000002000000003003b03003d039001c01001c000800e000000002400700000000008080300000a0bf50000000000000000000000000000000000000000000036c607ed601fac00000000000000000000000000000000000000000555555550000000000000000000000005555555500000000,0x100000,0x0,0x100000,3⟩,⟨0x1f81da80000000fc0ed4fc0ee4a000000000000000000000000000000000000040130280b8000b000160005800000000000000000000000001a60026000098000013082e000000000b000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000028038408020400c011a0c011c144000c0000000020006010000000004004000080000505fa80000000000000000000000000000000000000036c0000000000000036187ed0000000000000000000000000000000555500005555000000000000000000005555000055550000,0x2008000,0x0,0x2008000,3⟩,⟨0x1f81ea8000000000000007e076a00000003f03b62800000000000000001008a0004510049100960025000000000000000000000000001030112300450000080411600000c0049000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000020104220344001001201000c042808d000000000c026850000000001004000020000000002000020bed000000000000000000000000000000606000060000000030187ed0000180000000000000000000000000505050505050505000000000000000005050505050505050,0x2000020,0x0,0x2000020,3⟩,⟨0xfc0ed400000007e076a000000580000000000000000000000000028200241002a0005000140000000000000000000000000080100540001400001a00090000008002a00000000000000000000000000000000000000000000000000000000000000000000000000000000008000000004022104018110a019882009080300c94000000b10040c0000000040202100000000040000205f68000000000000000000000000000000000300607ed000000000360000000001801f6c00000000000000000000550055005500550000000000000000005500550055005500,0x400,0x0,0x400,3⟩,⟨0xfc0ee4000000000000003f03b6000000016000000000000120801100011100240009400000000000000000000000000200022100094000010c044000004001140000000000000000000000000000000000000000000000000000000000000000000000000000000002000000001009101005108080488881588004021400000010a034c00000002c0081100000000010000000002000002fac00000000000000000000000000c00000601fac000061800000001801f6c00000000000000000000444444444444444400000000000000004444444444444444,0x1,0x0,0x1,3⟩]⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma ctx_g65_ok : ctxBeq ctx_g65 (BinarySearch.mkCtxD [] (pr G3 65) 65 11 1) = true := by decide +kernel
@@ -7463,70 +7224,30 @@ lemma g65_1_f : fg65 0x3fbffffafeffeffbffffffbbfefeffefffffffbffffbfaffffffff 0 
 lemma g65_1 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x3fbffffafeffeffbffffffbbfefeffefffffffbffffbfaffffffff 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_1_f
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g65_2_f : fg65 0x100000000 0 = false := by decide +kernel
-lemma g65_2 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_2_f
+lemma g65_2_f : fg65 0x40500000000 0 = false := by decide +kernel
+lemma g65_2 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x40500000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_2_f
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g65_3_f : fg65 0x400000000 0 = false := by decide +kernel
-lemma g65_3 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x400000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_3_f
+lemma g65_3_f : fg65 0x100100000004000000000000000 0 = false := by decide +kernel
+lemma g65_3 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100100000004000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_3_f
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g65_4_f : fg65 0x40000000000 0 = false := by decide +kernel
-lemma g65_4 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x40000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_4_f
+lemma g65_4_f : fg65 0x44010000000000000000000000000000 0 = false := by decide +kernel
+lemma g65_4 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x44010000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_4_f
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g65_5_f : fg65 0x4000000000000000 0 = false := by decide +kernel
-lemma g65_5 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x4000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_5_f
+lemma g65_5_f : fg65 0x100100400000000000000000000000000000000000000 0 = false := by decide +kernel
+lemma g65_5 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100100400000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_5_f
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma g65_6_f : fg65 0x100000000000000000000000 0 = false := by decide +kernel
-lemma g65_6 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_6_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_7_f : fg65 0x100000000000000000000000000 0 = false := by decide +kernel
-lemma g65_7 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_7_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_8_f : fg65 0x10000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_8 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x10000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_8_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_9_f : fg65 0x4000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_9 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x4000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_9_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_10_f : fg65 0x40000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_10 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x40000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_10_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_11_f : fg65 0x400000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_11 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x400000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_11_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_12_f : fg65 0x100000000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_12 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_12_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_13_f : fg65 0x100000000000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_13 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x100000000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_13_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_14_f : fg65 0x10000000000000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_14 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x10000000000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_14_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_15_f : fg65 0x40000000000000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_15 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x40000000000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_15_f
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma g65_16_f : fg65 0x4000000000000000000000000000000000000000000000000000 0 = false := by decide +kernel
-lemma g65_16 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x4000000000000000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_16_f
-def gCs65 : List (ℕ × ℕ) := [(0x0,1),(0x3fbffffafeffeffbffffffbbfefeffefffffffbffffbfaffffffff,0),(0x100000000,0),(0x400000000,0),(0x40000000000,0),(0x4000000000000000,0),(0x100000000000000000000000,0),(0x100000000000000000000000000,0),(0x10000000000000000000000000000,0),(0x4000000000000000000000000000000,0),(0x40000000000000000000000000000000,0),(0x400000000000000000000000000000000000000,0),(0x100000000000000000000000000000000000000000,0),(0x100000000000000000000000000000000000000000000,0),(0x10000000000000000000000000000000000000000000000,0),(0x40000000000000000000000000000000000000000000000,0),(0x4000000000000000000000000000000000000000000000000000,0)]
+lemma g65_6_f : fg65 0x4000050000000000000000000000000000000000000000000000 0 = false := by decide +kernel
+lemma g65_6 : BinarySearch.chk [] (pr G3 65) 65 11 1 0x4000050000000000000000000000000000000000000000000000 0 = false := BinarySearch.chk_of_chkFastD ctx_g65_ok g65_6_f
+def gCs65 : List (ℕ × ℕ) := [(0x0,1),(0x3fbffffafeffeffbffffffbbfefeffefffffffbffffbfaffffffff,0),(0x40500000000,0),(0x100100000004000000000000000,0),(0x44010000000000000000000000000000,0),(0x100100400000000000000000000000000000000000000,0),(0x4000050000000000000000000000000000000000000000000000,0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma gCv65 : mFull gCs65 = true := by decide +kernel
 lemma gAl65 : ∀ p ∈ gCs65, BinarySearch.chk [] (pr G3 65) 65 11 1 p.1 p.2 = false := by
-  intro p hp; simp only [gCs65, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  intro p hp; simp only [gCs65, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl
   · exact g65_0
   · exact g65_1
   · exact g65_2
@@ -7534,16 +7255,6 @@ lemma gAl65 : ∀ p ∈ gCs65, BinarySearch.chk [] (pr G3 65) 65 11 1 p.1 p.2 = 
   · exact g65_4
   · exact g65_5
   · exact g65_6
-  · exact g65_7
-  · exact g65_8
-  · exact g65_9
-  · exact g65_10
-  · exact g65_11
-  · exact g65_12
-  · exact g65_13
-  · exact g65_14
-  · exact g65_15
-  · exact g65_16
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma g_65 : HasGrade 1 (65,11) := gradeFromFloor (t := 1) p_65 (by decide +kernel) (by decide +kernel) fun S sw hl => BinarySearch.rejectMinimum (Q := pr G3 65) (L := 12) (by decide +kernel) (by decide) (by decide) (fun e he => G3ok e (List.mem_of_mem_filter he)) sw hl p_65 gCs65 gCv65 gAl65
@@ -7572,10 +7283,10 @@ set_option maxHeartbeats 0 in
 lemma tr_160_65 : transferOK symBits5 (projectedWires [] 160) (projectedWires [] 65) 160 65 = true := by decide +kernel
 lemma p_160 : Imp [] 160 11 := transportFloor tr_160_65 p_65
 lemma g_160 : HasGrade 1 (160,11) := transportGrade tr_160_65 g_65
-def P2 : List (ℕ × ℕ) := [(3,9),(5,9),(6,10),(9,9),(10,9),(12,10),(17,9),(18,10),(20,9),(24,10),(33,9),(34,9),(36,9),(40,9),(48,9),(65,11),(66,9),(68,9),(72,9),(80,9),(96,10),(129,10),(130,9),(132,9),(136,9),(144,9),(160,11),(192,10)] ++ P3
-lemma P2ok : ∀ e ∈ P2, Imp [] e.1 e.2 := consFloor p_3 (consFloor p_5 (consFloor p_6 (consFloor p_9 (consFloor p_10 (consFloor p_12 (consFloor p_17 (consFloor p_18 (consFloor p_20 (consFloor p_24 (consFloor p_33 (consFloor p_34 (consFloor p_36 (consFloor p_40 (consFloor p_48 (consFloor p_65 (consFloor p_66 (consFloor p_68 (consFloor p_72 (consFloor p_80 (consFloor p_96 (consFloor p_129 (consFloor p_130 (consFloor p_132 (consFloor p_136 (consFloor p_144 (consFloor p_160 (consFloor p_192 (P3ok))))))))))))))))))))))))))))
-def G2 : List (ℕ × ℕ) := [(3,9),(5,9),(6,10),(9,9),(10,9),(12,10),(17,9),(18,10),(20,9),(24,10),(33,9),(34,9),(36,9),(40,9),(48,9),(65,11),(66,9),(68,9),(72,9),(80,9),(96,10),(129,10),(130,9),(132,9),(136,9),(144,9),(160,11),(192,10)] ++ G3
-lemma G2ok : ∀ e ∈ G2, HasGrade 1 e := consGrade g_3 (consGrade g_5 (consGrade g_6 (consGrade g_9 (consGrade g_10 (consGrade g_12 (consGrade g_17 (consGrade g_18 (consGrade g_20 (consGrade g_24 (consGrade g_33 (consGrade g_34 (consGrade g_36 (consGrade g_40 (consGrade g_48 (consGrade g_65 (consGrade g_66 (consGrade g_68 (consGrade g_72 (consGrade g_80 (consGrade g_96 (consGrade g_129 (consGrade g_130 (consGrade g_132 (consGrade g_136 (consGrade g_144 (consGrade g_160 (consGrade g_192 (G3ok))))))))))))))))))))))))))))
+def P2 : List (ℕ × ℕ) := [(6,10),(12,10),(18,10),(24,10),(65,11),(96,10),(129,10),(160,11),(192,10)] ++ P3
+lemma P2ok : ∀ e ∈ P2, Imp [] e.1 e.2 := consFloor p_6 (consFloor p_12 (consFloor p_18 (consFloor p_24 (consFloor p_65 (consFloor p_96 (consFloor p_129 (consFloor p_160 (consFloor p_192 (P3ok)))))))))
+def G2 : List (ℕ × ℕ) := [(6,10),(12,10),(18,10),(24,10),(65,11),(96,10),(129,10),(160,11),(192,10)] ++ G3
+lemma G2ok : ∀ e ∈ G2, HasGrade 1 e := consGrade g_6 (consGrade g_12 (consGrade g_18 (consGrade g_24 (consGrade g_65 (consGrade g_96 (consGrade g_129 (consGrade g_160 (consGrade g_192 (G3ok)))))))))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p_1 : Imp [] 1 12 := mkP P2ok (by decide +kernel)
@@ -7598,7 +7309,7 @@ set_option maxHeartbeats 0 in
 lemma tr_128_64 : transferOK symBits5 (projectedWires [] 128) (projectedWires [] 64) 128 64 = true := by decide +kernel
 lemma p_128 : Imp [] 128 12 := transportFloor tr_128_64 p_64
 lemma g_128 : HasGrade 1 (128,12) := transportGrade tr_128_64 g_64
-def ctx_p2 : CtxD := ⟨0x3df76ebfe76ebcfbbdbaebef76ebef7aeb5f7bb74000001efbddeafbddf2e000000780000001ef76eb546abfd945fdcadfdc8bfb500001ac51fdcabfb91fda80001fd9b616bfb9080001fd9b0c3f750fdcc3000003f6b0000000000000000000000000000000000000000000000000000000000000000,0x1efbb75ff3b75e7ddedd75f7bb75f7bd75afbddba000000f7deef57deef970000003c0000000f7bb75aa355feca2fee56fee45fda80000d628fee55fdc8fed40000fecdb0b5fdc840000fecd861fba87ee61800001fb580000000000000000000000000000000000000000000000000000000000000003df76ebfe76ebcfbbdbaebef76ebef7aeb5f7bb74000001efbddeafbddf2e000000780000001ef76eb546abfd945fdcadfdc8bfb500001ac51fdcabfb91fda80001fd9b616bfb9080001fd9b0c3f750fdcc3000003f6b3333333333333333333333333333333333333333333333333333333333333333,0x1084210842108421084210842108421084210,0x15ad2d4b56b6b5a96a5ad6b5ad5b4e7394e53,0,[⟨0x1efbb75ff3b75e000000000000000000000000000000000000000000000000000000000000000000012a305c0002e0004e0005c00000000000c00018000c0000000c0000001800000000c00000180006000000000180000000000000000000000000000000000000000000000000000000000000000003df0003fe0003cf8000003e00003e000021f000000000010f80000f8000080000004000000000f0003546abfd945fdcadfdc8bfb5000000000000000000000000000000000000000000000000000000000000000000003333333333333333333333333333333300000000000000000000000000000000,0x108421084000000000000000000040000000,0x0,0x108421084000000000000000000040000000,3⟩,⟨0x1efbb7400000007ddedd74000000000000000000000000000000000000000000000000000000000001aa201200009000090001200000009420b00016000b0000000b0000001400000000a00000140005000000000140000000000000000000000000000000000000000000000000000000000000000003d07402007400083bd00e80f40000f4000007a000000000803d00003d00040000002000000010074035460000000000000000000000001ac51fdcabfb91fda80001fd98000000000000000000000000000000000000003333333333333333000000000000000033333333333333330000000000000000,0x8000000210842000000000000002000000,0x0,0x8000000210842000000000000002000000,3⟩,⟨0x1ff3b74000000000000000000000000000000000000000007deef90000000000000000f000000010480402402064040480800000000040204808040400000404800048080000004048020808020240800000811000000000000000000000000000000000000000000000000000000000000000001004ab5404a8000212a080044a80042a84002254000000200112a2119b20000000080000001e004a800608000040000c0000800000000004000008000000000001fd980108000080001fd980c00000fdcc3000003f6b2222222222222222222222222222222222222222222222222222222222222222,0x4000002000020004010800000001,0x0,0x4000002000020004010800000001,3⟩,⟨0x7ddedd01f7bb75f7bd75a00000000000000000000000000000000000000000000000800503c0001c0001c00038000000d6202c00058002c0000002c0130a07800400003c0000070001c000000000700000000000000000000000000000000000000000000000000000000000000000020802818002820c3a0a003083683083a835001a000000000800d00800d002000000000000000880283000abfd900000000000000000001ac40000000000000000000003616bfb9080001fd980000000000000000000003333333300000000333333330000000033333333000000003333333300000000,0x100400000200000108420000000000100000,0x0,0x100400000200000108420000000000100000,3⟩,⟨0x1f7bb740000000fbddba000000f000000000000000000000000000000000000040120200a8000a0001400000040080a80014000a0000000a01a08024000000012010402a000a800000000280000000000000000000000000000000000000000000000000000000000000000010440606040610221018828c34608420600c61170000001e4200e04200e000000001000000004440604008000045fdc8000000000000018011fdc800000000000000003610000000000000030c3f750fdcc00000000003333000033330000333300003333000033330000333300003333000033330000,0x20000010000100001084000000008000,0x0,0x20000010000100001084000000008000,3⟩,⟨0x1f7bd74000000000000007deef500000000000003c000000000000000010088000441004800092000000200044100900049000000480103011004000008808001120044010000001240000000000000000000000000000000000000000000000000000000000000000041104806104840884122021104a293248010812400000042948ca08405200000007800000002110480402000000000200000bfb5000000c00000200001fda80000000060600000800000003003f75000003000003f6b3030303030303030303030303030303030303030303030303030303030303030,0x80000040000400080200800000020,0x0,0x80000040000400080200800000020,3⟩,⟨0xfbddba00000007deef57deef970000000000000000000000000002c200261202e000580000000080261405c002c0000002c0801405c00000002c18600980026018000000b0000000000000000000000000000000000000000000000000000000000000000008222001822008110880404222004218010a519400000000318c88318c90e00000000000000002220010000000400002dfdc800000000020100002bfb90000000000003006bfb900000000030c00000000030000000003300330033003300330033003300330033003300330033003300330033003300,0x100001000000800008001000210000000400,0x0,0x100001000000800008001000210000000400,3⟩]⟩
+def ctx_p2 : CtxD := ⟨0x3df76ebfe76ebcfbbdbaebef76ebef7aeb5f7bb74000001efbddeafbddf2e000000780000001ef76eb546abfd945fdcadfdc8bfb500001ac51fdcabfb91fda80001fd9b616bfb9080001fd9b0c3f750fdcc3000003f6b0000000000000000000000000000000000000000000000000000000000000000,0x1efbb75ff3b75e7ddedd75f7bb75f7bd75afbddba000000f7deef57deef970000003c0000000f7bb75aa355feca2fee56fee45fda80000d628fee55fdc8fed40000fecdb0b5fdc840000fecd861fba87ee61800001fb580000000000000000000000000000000000000000000000000000000000000003df76ebfe76ebcfbbdbaebef76ebef7aeb5f7bb74000001efbddeafbddf2e000000780000001ef76eb546abfd945fdcadfdc8bfb500001ac51fdcabfb91fda80001fd9b616bfb9080001fd9b0c3f750fdcc3000003f6b3333333333333333333333333333333333333333333333333333333333333333,0x42108421084210842108421084210,0x5eb7bdef7bdeb4a56b6a52d6b5652,0,[⟨0x1efbb75ff3b75e000000000000000000000000000000000000000000000000000000000000000000012a305c0002e0004e0005c00000000000c00018000c0000000c0000001800000000c00000180006000000000180000000000000000000000000000000000000000000000000000000000000000003df0003fe0003cf8000003e00003e000021f000000000010f80000f8000080000004000000000f0003546abfd945fdcadfdc8bfb5000000000000000000000000000000000000000000000000000000000000000000003333333333333333333333333333333300000000000000000000000000000000,0x4210800000021084000000000000,0x0,0x4210800000021084000000000000,3⟩,⟨0x1efbb7400000007ddedd74000000000000000000000000000000000000000000000000000000000001aa201200009000090001200000009420b00016000b0000000b0000001400000000a00000140005000000000140000000000000000000000000000000000000000000000000000000000000000003d07402007400083bd00e80f40000f4000007a000000000803d00003d00040000002000000010074035460000000000000000000000001ac51fdcabfb91fda80001fd98000000000000000000000000000000000000003333333333333333000000000000000033333333333333330000000000000000,0x4000042000020000210800000000,0x0,0x4000042000020000210800000000,3⟩,⟨0x1ff3b74000000000000000000000000000000000000000007deef90000000000000000f000000010480402402064040480800000000040204808040400000404800048080000004048020808020240800000811000000000000000000000000000000000000000000000000000000000000000001004ab5404a8000212a080044a80042a84002254000000200112a2119b20000000080000001e004a800608000040000c0000800000000004000008000000000001fd980108000080001fd980c00000fdcc3000003f6b2222222222222222222222222222222222222222222222222222222222222222,0x400004000800000400,0x0,0x400004000800000400,3⟩,⟨0x7ddedd01f7bb75f7bd75a00000000000000000000000000000000000000000000000800503c0001c0001c00038000000d6202c00058002c0000002c0130a07800400003c0000070001c000000000700000000000000000000000000000000000000000000000000000000000000000020802818002820c3a0a003083683083a835001a000000000800d00800d002000000000000000880283000abfd900000000000000000001ac40000000000000000000003616bfb9080001fd980000000000000000000003333333300000000333333330000000033333333000000003333333300000000,0x200040108001000200040000000,0x0,0x200040108001000200040000000,3⟩,⟨0x1f7bb740000000fbddba000000f000000000000000000000000000000000000040120200a8000a0001400000040080a80014000a0000000a01a08024000000012010402a000a800000000280000000000000000000000000000000000000000000000000000000000000000010440606040610221018828c34608420600c61170000001e4200e04200e000000001000000004440604008000045fdc8000000000000018011fdc800000000000000003610000000000000030c3f750fdcc00000000003333000033330000333300003333000033330000333300003333000033330000,0x10002100400000000002100020,0x0,0x10002100400000000002100020,3⟩,⟨0x1f7bd74000000000000007deef500000000000003c000000000000000010088000441004800092000000200044100900049000000480103011004000008808001120044010000001240000000000000000000000000000000000000000000000000000000000000000041104806104840884122021104a293248010812400000042948ca08405200000007800000002110480402000000000200000bfb5000000c00000200001fda80000000060600000800000003003f75000003000003f6b3030303030303030303030303030303030303030303030303030303030303030,0x802008400000000000108001,0x0,0x802008400000000000108001,3⟩,⟨0xfbddba00000007deef57deef970000000000000000000000000002c200261202e000580000000080261405c002c0000002c0801405c00000002c18600980026018000000b0000000000000000000000000000000000000000000000000000000000000000008222001822008110880404222004218010a519400000000318c88318c90e00000000000000002220010000000400002dfdc800000000020100002bfb90000000000003006bfb900000000030c00000000030000000003300330033003300330033003300330033003300330033003300330033003300,0x4210840108000080010042008400,0x0,0x4210840108000080010042008400,3⟩]⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma ctx_p2_ok : ctxBeq ctx_p2 (mkCtxD0 [] (pr P2 2) 2 12) = true := by decide +kernel
@@ -7611,64 +7322,28 @@ set_option maxHeartbeats 0 in
 lemma p2_0_1 : f_p2 0 0x3fffffffffffffbbefbbffffbeebaebbefffffefbffbffffffffff 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_0_2 : f_p2 0 0x40000000000 0 = false := by decide +kernel
+lemma p2_0_2 : f_p2 0 0x1040040000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_0_3 : f_p2 0 0x40000000000000 0 = false := by decide +kernel
+lemma p2_0_3 : f_p2 0 0x441000000000000000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_0_4 : f_p2 0 0x1000000000000000 0 = false := by decide +kernel
+lemma p2_0_4 : f_p2 0 0x51000000000000000000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_0_5 : f_p2 0 0x1000000000000000000000 0 = false := by decide +kernel
+lemma p2_0_5 : f_p2 0 0x11400000000000000000000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_0_6 : f_p2 0 0x40000000000000000000000 0 = false := by decide +kernel
+lemma p2_0_6 : f_p2 0 0x440000400000000000000000000000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_0_7 : f_p2 0 0x400000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_8 : f_p2 0 0x1000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_9 : f_p2 0 0x10000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_10 : f_p2 0 0x40000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_11 : f_p2 0 0x400000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_12 : f_p2 0 0x1000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_13 : f_p2 0 0x10000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_14 : f_p2 0 0x400000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_15 : f_p2 0 0x40000000000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_16 : f_p2 0 0x400000000000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_17 : f_p2 0 0x10000000000000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_18 : f_p2 0 0x400000000000000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_0_19 : f_p2 0 0x4000000000000000000000000000000000000000 0 = false := by decide +kernel
-def p2C0 : List (ℕ × ℕ) := [(0x0,1),(0x3fffffffffffffbbefbbffffbeebaebbefffffefbffbffffffffff,0),(0x40000000000,0),(0x40000000000000,0),(0x1000000000000000,0),(0x1000000000000000000000,0),(0x40000000000000000000000,0),(0x400000000000000000000000,0),(0x1000000000000000000000000,0),(0x10000000000000000000000000,0),(0x40000000000000000000000000,0),(0x400000000000000000000000000,0),(0x1000000000000000000000000000,0),(0x10000000000000000000000000000,0),(0x400000000000000000000000000000,0),(0x40000000000000000000000000000000000,0),(0x400000000000000000000000000000000000,0),(0x10000000000000000000000000000000000000,0),(0x400000000000000000000000000000000000000,0),(0x4000000000000000000000000000000000000000,0)]
+lemma p2_0_7 : f_p2 0 0x4410000000000000000000000000000000000000 0 = false := by decide +kernel
+def p2C0 : List (ℕ × ℕ) := [(0x0,1),(0x3fffffffffffffbbefbbffffbeebaebbefffffefbffbffffffffff,0),(0x1040040000000000,0),(0x441000000000000000000000,0),(0x51000000000000000000000000,0),(0x11400000000000000000000000000,0),(0x440000400000000000000000000000000000,0),(0x4410000000000000000000000000000000000000,0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p2V0 : mFull p2C0 = true := by decide +kernel
 lemma p2A0 : ∀ p ∈ p2C0, chk [] (pr P2 2) 2 12 0 p.1 p.2 = false := by
-  intro p hp; simp only [p2C0, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  intro p hp; simp only [p2C0, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
   · exact chk0_of_chk0FastD ctx_p2_ok p2_0_0
   · exact chk0_of_chk0FastD ctx_p2_ok p2_0_1
   · exact chk0_of_chk0FastD ctx_p2_ok p2_0_2
@@ -7677,18 +7352,6 @@ lemma p2A0 : ∀ p ∈ p2C0, chk [] (pr P2 2) 2 12 0 p.1 p.2 = false := by
   · exact chk0_of_chk0FastD ctx_p2_ok p2_0_5
   · exact chk0_of_chk0FastD ctx_p2_ok p2_0_6
   · exact chk0_of_chk0FastD ctx_p2_ok p2_0_7
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_8
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_9
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_10
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_11
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_12
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_13
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_14
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_15
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_16
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_17
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_18
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_0_19
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p2_1_0 : f_p2 1 0x0 1 = false := by decide +kernel
@@ -7697,48 +7360,24 @@ set_option maxHeartbeats 0 in
 lemma p2_1_1 : f_p2 1 0x3fffffffffffffbbefbbffffbeebaebbefffffefbffbffffffffff 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_1_2 : f_p2 1 0x40040000000000 0 = false := by decide +kernel
+lemma p2_1_2 : f_p2 1 0x441000001040040000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_1_3 : f_p2 1 0x1000001000000000000000 0 = false := by decide +kernel
+lemma p2_1_3 : f_p2 1 0x11451000000000000000000000000 0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma p2_1_4 : f_p2 1 0x440000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_1_5 : f_p2 1 0x11000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_1_6 : f_p2 1 0x440000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_1_7 : f_p2 1 0x11000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_1_8 : f_p2 1 0x40000400000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_1_9 : f_p2 1 0x10400000000000000000000000000000000000 0 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma p2_1_10 : f_p2 1 0x4400000000000000000000000000000000000000 0 = false := by decide +kernel
-def p2C1 : List (ℕ × ℕ) := [(0x0,1),(0x3fffffffffffffbbefbbffffbeebaebbefffffefbffbffffffffff,0),(0x40040000000000,0),(0x1000001000000000000000,0),(0x440000000000000000000000,0),(0x11000000000000000000000000,0),(0x440000000000000000000000000,0),(0x11000000000000000000000000000,0),(0x40000400000000000000000000000000000,0),(0x10400000000000000000000000000000000000,0),(0x4400000000000000000000000000000000000000,0)]
+lemma p2_1_4 : f_p2 1 0x4410440000400000000000000000000000000000 0 = false := by decide +kernel
+def p2C1 : List (ℕ × ℕ) := [(0x0,1),(0x3fffffffffffffbbefbbffffbeebaebbefffffefbffbffffffffff,0),(0x441000001040040000000000,0),(0x11451000000000000000000000000,0),(0x4410440000400000000000000000000000000000,0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p2V1 : mFull p2C1 = true := by decide +kernel
 lemma p2A1 : ∀ p ∈ p2C1, chk [] (pr P2 2) 2 12 1 p.1 p.2 = false := by
-  intro p hp; simp only [p2C1, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  intro p hp; simp only [p2C1, List.mem_cons, List.not_mem_nil, or_false] at hp; rcases hp with rfl|rfl|rfl|rfl|rfl
   · exact chk0_of_chk0FastD ctx_p2_ok p2_1_0
   · exact chk0_of_chk0FastD ctx_p2_ok p2_1_1
   · exact chk0_of_chk0FastD ctx_p2_ok p2_1_2
   · exact chk0_of_chk0FastD ctx_p2_ok p2_1_3
   · exact chk0_of_chk0FastD ctx_p2_ok p2_1_4
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_1_5
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_1_6
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_1_7
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_1_8
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_1_9
-  · exact chk0_of_chk0FastD ctx_p2_ok p2_1_10
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma p2_2_f : f_p2 2 FF 1 = false := by decide +kernel
@@ -7810,82 +7449,15 @@ def P1 : List (ℕ × ℕ) := [(1,12),(2,13),(4,13),(8,13),(16,13),(32,12),(64,1
 lemma P1ok : ∀ e ∈ P1, Imp [] e.1 e.2 := consFloor p_1 (consFloor p_2 (consFloor p_4 (consFloor p_8 (consFloor p_16 (consFloor p_32 (consFloor p_64 (consFloor p_128 (P2ok))))))))
 def G1 : List (ℕ × ℕ) := [(1,12),(2,12),(4,12),(8,12),(16,12),(32,12),(64,12),(128,12)] ++ G2
 lemma G1ok : ∀ e ∈ G1, HasGrade 1 e := consGrade g_1 (consGrade g_2 (consGrade g_4 (consGrade g_8 (consGrade g_16 (consGrade g_32 (consGrade g_64 (consGrade g_128 (G2ok))))))))
-def ctx_bs : CtxD := ⟨0x3fffffbfffffbefffffefbfffffbfffffbdfffffdfffffdefffffefffffef7fffff7bfffffbdeffffb556abfff55fffadfffabfff6fffdad55fffabfff5fffafffdfffb6d6bfff6afffdfffb6dbfff6fffdb6fffdbfff0000000000000000000000000000000000000000000000000000000000000000,0x1fffffdfffffdf7fffff7dfffffdfffffdefffffefffffef7fffff7fffff7bfffffbdfffffdef7fffdaab55fffaafffd6fffd5fffb7ffed6aafffd5fffafffd7ffefffdb6b5fffb57ffefffdb6dfffb7ffedb7ffedfff80000000000000000000000000000000000000000000000000000000000000003fffffbfffffbefffffefbfffffbfffffbdfffffdfffffdefffffefffffef7fffff7bfffffbdeffffb556abfff55fffadfffabfff6fffdad55fffabfff5fffafffdfffb6d6bfff6afffdfffb6dbfff6fffdb6fffdbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff,0x2108421084210842108421084210842108421084210842108421084210842108421084210842108421084210842108421084210842108421084210,0x2f7c5ef7be2d6b5ad8c62f8b5f17bdef7bdb16c5b18b62d6c5f18c5b18c6318c62d8c62f8a4eb5ad694ad6b59d6b5ad695a5695ad2b594a518c632,0,[⟨0x1fffffdfffffdf000000000000000000000000000000000000000000000000000000000000000000012ab05c0002e0004e0005c00270000000c00018000c0006000c0000001800006000c00000180006000006000180000000000000000000000000000000000000000000000000000000000000000003ff8003ff8003efc000003f00003f000021f80001f800010fc0000fc000087e000043f0000200f8003556abfff55fffadfffabfff6fffc000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000,0x200842108421084210842108421080000000000000000000000000000000000000000000084210842000000000000000000000000000800000000,0x0,0x200842108421084210842108421080000000000000000000000000000000000000000000084210842000000000000000000000000000800000000,3⟩,⟨0x1fffffc00000007fffff7c000000000000000000000000000000000000000000000000000000000001aaa012000090000900012000480094a0b00016000b0005800b0000001400005000a00000140005000005000140000000000000000000000000000000000000000000000000000000000000000003f07c02007c00083ff00f80fc0000fc000007e00007e000803f00003f000401f800200fc0011007c035560000000000000000000000001ad55fffabfff5fffafffdfff800000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffffff0000000000000000,0x10842108400000000000000000004210842108421084210000000000000000000000000080000000108421080000000000000000000040000000,0x0,0x10842108400000000000000000004210842108421084210000000000000000000000000080000000108421080000000000000000000040000000,3⟩,⟨0x1fffffc000000000000000000000000000000000000000007fffff000000001fffffc0f0000000104805024028640484809320280000402848090404920284058000480901202840580208091202c0b20484813000000000000000000000000000000000000000000000000000000000000000001004ab5504a8000212a080044a80042a84002254002234200112a2119ba0000893082155d81e004a800608000040000c0000800060000004000008000000020001fff801080000a0001fff80c00006fffc360001bfffaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0x10000000400000200002000401080000040000400080210000100020084000802100421000000002000000080000040000400080210000000001,0x0,0x10000000400000200002000401080000040000400080210000100020084000802100421000000002000000080000040000400080210000000001,3⟩,⟨0x7fffff01fffffdfffffde00000000000000000000000000000000000000000000000800503c0001c0001c00038000e00d6a02c00058002c0016002c0134a0780241e003c0000070001c00001c000700000000000000000000000000000000000000000000000000000000000000000020803818003820c3e0e003083f83083f83d001e01001e000800f00800f00240078002003c008880383000abfff00000000000000000001ad400000000000000000000036d6bfff6afffdfff8000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000,0x200800000021084200000000000004210840000000000000842108421084000000000000004000000100000004210840000000000000002000000,0x0,0x200800000021084200000000000004210840000000000000842108421084000000000000004000000100000004210840000000000000002000000,3⟩,⟨0x1fffffc0000000fffffefffffef000000000000000000000000000000000000040130280b8000b00016000580400a0b80016000b0005800b01a68026000098013013482e020b80000b0002c0000000000000000000000000000000000000000000000000000000000000000010440606040610221018828c3c608420600c611f0c611f1e4200e04200e002100701108038004440604008000055fff8000000000000018015fff8000000000000000036d0000000000000036dbfff6fffc0000000000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000,0x10040000020000010842000000004000002108400000000842100000000210842100000000200000008000004000002108400000000000100000,0x0,0x10040000020000010842000000004000002108400000000842100000000210842100000000200000008000004000002108400000000000100000,3⟩,⟨0x1fffffc000000000000007fffff00000003fffffbc00000000000000001008a00045100491009600250020004510092204b0025004a0103011234045008a080411600450d00490812c0000000000000000000000000000000000000000000000000000000000000000041104806104840884122021104a29364801081241080c442948da08405200c626b7842021802110480402000000000200002bfff000000c00000200005fff8000000006060000680000000301bfff00001b00001bffff0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0,0x10000100000080000800100021000010000100020004200040008001080200042008401000000800000020000010000100020004200000000400,0x0,0x10000100000080000800100021000010000100020004200040008001080200042008401000000800000020000010000100020004200000000400,3⟩,⟨0xfffffe00000007fffff7fffff78000000000000000000000000002c200261202e000580016000080261405c002c0016002c0801405c00016002c1a60098002609a02e000b0000000000000000000000000000000000000000000000000000000000000000008222101822108110884404222104218110a519c82109080318c9c318c9cf10840c00842060402221010000000400002dfff800000000020100002bfff0000000000003006bfff00000000036c000000001b6fffc0000ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00,0x200002000001000010000108400000200002000021080000800008420000210800008420000010000000400000200002000021080000000008000,0x0,0x200002000001000010000108400000200002000021080000800008420000210800008420000010000000400000200002000021080000000008000,3⟩,⟨0xfffffe000000000000003fffff81fffffde000000000000130801180011900251009c00020118002320129009c0130020002311009c013010c0453011841011cc04a0000000000000000000000000000000000000000000000000000000000000000020891001891020442441010891010851080844888c55a8004221404220c10a534e00319973c008910010000001000000000200006fffc01040000000040002fffc00000c0000062fffc00006180006000186fffd8000cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc,0x200000008000004000040008020080000800008001004010002000401004010040108021000000040000001000000800008001004010000000020,0x0,0x200000008000004000040008020080000800008001004010002000401004010040108021000000040000001000000800008001004010000000020,3⟩]⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma ctx_bs_ok : ctxBeq ctx_bs (mkCtxD0 [] (pr P1 0) 0 14) = true := by decide +kernel
-noncomputable def f_bs (t h p : ℕ) : Bool := chk0FastD ctx_bs 14 t h p
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_0_f : f_bs 0 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_1_f : f_bs 1 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_2_f : f_bs 2 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_3_f : f_bs 3 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_4_f : f_bs 4 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_5_f : f_bs 5 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_6_f : f_bs 6 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_7_f : f_bs 7 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_8_f : f_bs 8 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_9_f : f_bs 9 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_10_f : f_bs 10 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_11_f : f_bs 11 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_12_f : f_bs 12 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_13_f : f_bs 13 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma bs_14_f : f_bs 14 FF 1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma baseFloor : Imp [] 0 15 := by
-  refine imp_of (E := []) (Q := pr P1 0) (Z := 0) (L := 15) (Or.inl rfl) (by decide +kernel) (by decide) (fun e he => P1ok e (List.mem_of_mem_filter he)) (Or.inr fun t ht => ?_)
-  interval_cases t
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_0_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_1_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_2_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_3_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_4_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_5_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_6_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_7_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_8_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_9_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_10_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_11_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_12_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_13_f⟩
-  · exact ⟨[(FF,1)], ffull, fun p hp => by simp only [List.mem_singleton] at hp; subst hp; exact chk0_of_chk0FastD ctx_bs_ok bs_14_f⟩
-def ctx_rt : CtxD := ⟨0x3fffffbfffffbefffffefbfffffbfffffbdfffffdfffffdefffffefffffef7fffff7bfffffbdeffffb556abfff55fffadfffabfff6fffdad55fffabfff5fffafffdfffb6d6bfff6afffdfffb6dbfff6fffdb6fffdbfff0000000000000000000000000000000000000000000000000000000000000000,0x1fffffdfffffdf7fffff7dfffffdfffffdefffffefffffef7fffff7fffff7bfffffbdfffffdef7fffdaab55fffaafffd6fffd5fffb7ffed6aafffd5fffafffd7ffefffdb6b5fffb57ffefffdb6dfffb7ffedb7ffedfff80000000000000000000000000000000000000000000000000000000000000003fffffbfffffbefffffefbfffffbfffffbdfffffdfffffdefffffefffffef7fffff7bfffffbdeffffb556abfff55fffadfffabfff6fffdad55fffabfff5fffafffdfffb6d6bfff6afffdfffb6dbfff6fffdb6fffdbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff,0x2108421084210842108421084210842108421084210842108421084210842108421084210842108421084210842108421084210842108421084210,0x2f7c5ef7be2d6b5ad8c62f8b5f17bdef7bdb16c5b18b62d6c5f18c5b18c6318c62d8c62f8a4eb5ad694ad6b59d6b5ad695a5695ad2b594a5294a52,0,[⟨0x1fffffdfffffdf000000000000000000000000000000000000000000000000000000000000000000012ab05c0002e0004e0005c00270000000c00018000c0006000c0000001800006000c00000180006000006000180000000000000000000000000000000000000000000000000000000000000000003ff8003ff8003efc000003f00003f000021f80001f800010fc0000fc000087e000043f0000200f8003556abfff55fffadfffabfff6fffc000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000,0x200842108421084210842108421080000000000000000000000000000000000000000000084210842000000000000000000000000000800000000,0x0,0x200842108421084210842108421080000000000000000000000000000000000000000000084210842000000000000000000000000000800000000,3⟩,⟨0x1fffffc00000007fffff7c000000000000000000000000000000000000000000000000000000000001aaa012000090000900012000480094a0b00016000b0005800b0000001400005000a00000140005000005000140000000000000000000000000000000000000000000000000000000000000000003f07c02007c00083ff00f80fc0000fc000007e00007e000803f00003f000401f800200fc0011007c035560000000000000000000000001ad55fffabfff5fffafffdfff800000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffffff0000000000000000,0x10842108400000000000000000004210842108421084210000000000000000000000000080000000108421080000000000000000000040000000,0x0,0x10842108400000000000000000004210842108421084210000000000000000000000000080000000108421080000000000000000000040000000,3⟩,⟨0x1fffffc000000000000000000000000000000000000000007fffff000000001fffffc0f0000000104805024028640484809320280000402848090404920284058000480901202840580208091202c0b20484813000000000000000000000000000000000000000000000000000000000000000001004ab5504a8000212a080044a80042a84002254002234200112a2119ba0000893082155d81e004a800608000040000c0000800060000004000008000000020001fff801080000a0001fff80c00006fffc360001bfffaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0x10000000400000200002000401080000040000400080210000100020084000802100421000000002000000080000040000400080210000000001,0x0,0x10000000400000200002000401080000040000400080210000100020084000802100421000000002000000080000040000400080210000000001,3⟩,⟨0x7fffff01fffffdfffffde00000000000000000000000000000000000000000000000800503c0001c0001c00038000e00d6a02c00058002c0016002c0134a0780241e003c0000070001c00001c000700000000000000000000000000000000000000000000000000000000000000000020803818003820c3e0e003083f83083f83d001e01001e000800f00800f00240078002003c008880383000abfff00000000000000000001ad400000000000000000000036d6bfff6afffdfff8000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000,0x200800000021084200000000000004210840000000000000842108421084000000000000004000000100000004210840000000000000002000000,0x0,0x200800000021084200000000000004210840000000000000842108421084000000000000004000000100000004210840000000000000002000000,3⟩,⟨0x1fffffc0000000fffffefffffef000000000000000000000000000000000000040130280b8000b00016000580400a0b80016000b0005800b01a68026000098013013482e020b80000b0002c0000000000000000000000000000000000000000000000000000000000000000010440606040610221018828c3c608420600c611f0c611f1e4200e04200e002100701108038004440604008000055fff8000000000000018015fff8000000000000000036d0000000000000036dbfff6fffc0000000000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000,0x10040000020000010842000000004000002108400000000842100000000210842100000000200000008000004000002108400000000000100000,0x0,0x10040000020000010842000000004000002108400000000842100000000210842100000000200000008000004000002108400000000000100000,3⟩,⟨0x1fffffc000000000000007fffff00000003fffffbc00000000000000001008a00045100491009600250020004510092204b0025004a0103011234045008a080411600450d00490812c0000000000000000000000000000000000000000000000000000000000000000041104806104840884122021104a29364801081241080c442948da08405200c626b7842021802110480402000000000200002bfff000000c00000200005fff8000000006060000680000000301bfff00001b00001bffff0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0,0x10000100000080000800100021000010000100020004200040008001080200042008401000000800000020000010000100020004200000000400,0x0,0x10000100000080000800100021000010000100020004200040008001080200042008401000000800000020000010000100020004200000000400,3⟩,⟨0xfffffe00000007fffff7fffff78000000000000000000000000002c200261202e000580016000080261405c002c0016002c0801405c00016002c1a60098002609a02e000b0000000000000000000000000000000000000000000000000000000000000000008222101822108110884404222104218110a519c82109080318c9c318c9cf10840c00842060402221010000000400002dfff800000000020100002bfff0000000000003006bfff00000000036c000000001b6fffc0000ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00,0x200002000001000010000108400000200002000021080000800008420000210800008420000010000000400000200002000021080000000008000,0x0,0x200002000001000010000108400000200002000021080000800008420000210800008420000010000000400000200002000021080000000008000,3⟩,⟨0xfffffe000000000000003fffff81fffffde000000000000130801180011900251009c00020118002320129009c0130020002311009c013010c0453011841011cc04a0000000000000000000000000000000000000000000000000000000000000000020891001891020442441010891010851080844888c55a8004221404220c10a534e00319973c008910010000001000000000200006fffc01040000000040002fffc00000c0000062fffc00006180006000186fffd8000cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc,0x200000008000004000040008020080000800008001004010002000401004010040108021000000040000001000000800008001004010000000020,0x0,0x200000008000004000040008020080000800008001004010002000401004010040108021000000040000001000000800008001004010000000020,3⟩]⟩
+lemma baseFloor : Imp [] 0 15 := mkP P1ok (by decide +kernel)
+def ctx_rt : CtxD := ⟨0x3fffffbfffffbefffffefbfffffbfffffbdfffffdfffffdefffffefffffef7fffff7bfffffbdeffffb556abfff55fffadfffabfff6fffdad55fffabfff5fffafffdfffb6d6bfff6afffdfffb6dbfff6fffdb6fffdbfff0000000000000000000000000000000000000000000000000000000000000000,0x1fffffdfffffdf7fffff7dfffffdfffffdefffffefffffef7fffff7fffff7bfffffbdfffffdef7fffdaab55fffaafffd6fffd5fffb7ffed6aafffd5fffafffd7ffefffdb6b5fffb57ffefffdb6dfffb7ffedb7ffedfff80000000000000000000000000000000000000000000000000000000000000003fffffbfffffbefffffefbfffffbfffffbdfffffdfffffdefffffefffffef7fffff7bfffffbdeffffb556abfff55fffadfffabfff6fffdad55fffabfff5fffafffdfffb6d6bfff6afffdfffb6dbfff6fffdb6fffdbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff,0x1084210842108421084210842108421084210842108421084210842108421084210842108421084210,0x19cdf39ce739be739cdef7bdad6b5b17b5ef7bdef7b5ad8b5ad7b6318b62f49d293a529494a5294a52,0,[⟨0x1fffffdfffffdf000000000000000000000000000000000000000000000000000000000000000000012ab05c0002e0004e0005c00270000000c00018000c0006000c0000001800006000c00000180006000006000180000000000000000000000000000000000000000000000000000000000000000003ff8003ff8003efc000003f00003f000021f80001f800010fc0000fc000087e000043f0000200f8003556abfff55fffadfffabfff6fffc000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff00000000000000000000000000000000,0x108421080000000000421084210842108421000000000000000000000000108400000000800000000,0x0,0x108421080000000000421084210842108421000000000000000000000000108400000000800000000,3⟩,⟨0x1fffffc00000007fffff7c000000000000000000000000000000000000000000000000000000000001aaa012000090000900012000480094a0b00016000b0005800b0000001400005000a00000140005000005000140000000000000000000000000000000000000000000000000000000000000000003f07c02007c00083ff00f80fc0000fc000007e00007e000803f00003f000401f800200fc0011007c035560000000000000000000000001ad55fffabfff5fffafffdfff800000000000000000000000000000000000000ffffffffffffffff0000000000000000ffffffffffffffff0000000000000000,0x108000004210800000421080000000000000084210842108420000000000100021000000040000000,0x0,0x108000004210800000421080000000000000084210842108420000000000100021000000040000000,3⟩,⟨0x1fffffc000000000000000000000000000000000000000007fffff000000001fffffc0f0000000104805024028640484809320280000402848090404920284058000480901202840580208091202c0b20484813000000000000000000000000000000000000000000000000000000000000000001004ab5504a8000212a080044a80042a84002254002234200112a2119ba0000893082155d81e004a800608000040000c0000800060000004000008000000020001fff801080000a0001fff80c00006fffc360001bfffaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,0x1000000800108000000000040100421000000802008420000000802000401000000000000001,0x0,0x1000000800108000000000040100421000000802008420000000802000401000000000000001,3⟩,⟨0x7fffff01fffffdfffffde00000000000000000000000000000000000000000000000800503c0001c0001c00038000e00d6a02c00058002c0016002c0134a0780241e003c0000070001c00001c000700000000000000000000000000000000000000000000000000000000000000000020803818003820c3e0e003083f83083f83d001e01001e000800f00800f00240078002003c008880383000abfff00000000000000000001ad400000000000000000000036d6bfff6afffdfff8000000000000000000000ffffffff00000000ffffffff00000000ffffffff00000000ffffffff00000000,0x400004000042000000004210840000000084210800000001080000000008020000000002000000,0x0,0x400004000042000000004210840000000084210800000001080000000008020000000002000000,3⟩,⟨0x1fffffc0000000fffffefffffef000000000000000000000000000000000000040130280b8000b00016000580400a0b80016000b0005800b01a68026000098013013482e020b80000b0002c0000000000000000000000000000000000000000000000000000000000000000010440606040610221018828c3c608420600c611f0c611f1e4200e04200e002100701108038004440604008000055fff8000000000000018015fff8000000000000000036d0000000000000036dbfff6fffc0000000000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000,0x100021000210840108400004000002100000080000042000001004210800000000084000000100000,0x0,0x100021000210840108400004000002100000080000042000001004210800000000084000000100000,3⟩,⟨0x1fffffc000000000000007fffff00000003fffffbc00000000000000001008a00045100491009600250020004510092204b0025004a0103011234045008a080411600450d00490812c0000000000000000000000000000000000000000000000000000000000000000041104806104840884122021104a29364801081241080c442948da08405200c626b7842021802110480402000000000200002bfff000000c00000200005fff8000000006060000680000000301bfff00001b00001bffff0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0,0x100001080210802108001000010002000020000200040000401004010840000000000210000000400,0x0,0x100001080210802108001000010002000020000200040000401004010840000000000210000000400,3⟩,⟨0xfffffe00000007fffff7fffff78000000000000000000000000002c200261202e000580016000080261405c002c0016002c0801405c00016002c1a60098002609a02e000b0000000000000000000000000000000000000000000000000000000000000000008222101822108110884404222104218110a519c82109080318c9c318c9cf10840c00842060402221010000000400002dfff800000000020100002bfff0000000000003006bfff00000000036c000000001b6fffc0000ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00ff00,0x8420084200042100020000200000008400004000000108000084200042000000080200000008000,0x0,0x8420084200042100020000200000008400004000000108000084200042000000080200000008000,3⟩,⟨0xfffffe000000000000003fffff81fffffde000000000000130801180011900251009c00020118002320129009c0130020002311009c013010c0453011841011cc04a0000000000000000000000000000000000000000000000000000000000000000020891001891020442441010891010851080844888c55a8004221404220c10a534e00319973c008910010000001000000000200006fffc01040000000040002fffc00000c0000062fffc00006180006000186fffd8000cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc,0x8420084010042008000080000800008001000010000100020080210042000000004010000000020,0x0,0x8420084010042008000080000800008001000010000100020080210042000000004010000000020,3⟩]⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma ctx_rt_ok : ctxBeq ctx_rt (BinarySearch.mkCtxD [] (pr G1 0) 0 15 1) = true := by decide +kernel
 noncomputable def frt (h p : ℕ) : Bool := BinarySearch.chkFastD ctx_rt 15 1 h p
-noncomputable def frtd (h1 ph h2 : ℕ) : Bool := BinarySearch.chk2D ctx_rt 15 1 h1 ph 2 h2
+noncomputable def frtd (h1 ph d1 h2 : ℕ) : Bool := BinarySearch.chk2D ctx_rt 15 1 h1 ph d1 h2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma rt_0_f : frt 0x0 1 = false := by decide +kernel
@@ -7896,316 +7468,220 @@ lemma rt_1_f : frt 0x40000 0 = false := by decide +kernel
 lemma rt_1 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x40000 0 = false := BinarySearch.chk_of_chkFastD ctx_rt_ok rt_1_f
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_2_0 : frtd 0x4000000000000000 0 s5_0 = false := by decide +kernel
+lemma rt_2_0 : frtd 0x4000000000000000 0 0 FF = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_2_1 : frtd 0x4000000000000000 0 s5_1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_2_2 : frtd 0x4000000000000000 0 s5_2 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_2_3 : frtd 0x4000000000000000 0 s5_3 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_2_4 : frtd 0x4000000000000000 0 s5_4 = false := by decide +kernel
+lemma rt_2_1 : frtd 0x4000000000000000 0 1 FF = false := by decide +kernel
 lemma rt_2 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x4000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_5) (Or.inl rfl) m2_5_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_5, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_1) (Or.inr rfl) m2_1_cov ?_
+  intro d1 hd1 H2 hH; simp only [m2_1, List.mem_singleton] at hH; subst hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1; rcases hd1 with rfl | rfl
   · exact rt_2_0
   · exact rt_2_1
-  · exact rt_2_2
-  · exact rt_2_3
-  · exact rt_2_4
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_3_0 : frtd 0x400000000000000000 0 s5_0 = false := by decide +kernel
+lemma rt_3_0 : frtd 0x400000000000000000 0 0 FF = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_3_1 : frtd 0x400000000000000000 0 s5_1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_3_2 : frtd 0x400000000000000000 0 s5_2 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_3_3 : frtd 0x400000000000000000 0 s5_3 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_3_4 : frtd 0x400000000000000000 0 s5_4 = false := by decide +kernel
+lemma rt_3_1 : frtd 0x400000000000000000 0 1 FF = false := by decide +kernel
 lemma rt_3 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x400000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_5) (Or.inl rfl) m2_5_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_5, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_1) (Or.inr rfl) m2_1_cov ?_
+  intro d1 hd1 H2 hH; simp only [m2_1, List.mem_singleton] at hH; subst hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1; rcases hd1 with rfl | rfl
   · exact rt_3_0
   · exact rt_3_1
-  · exact rt_3_2
-  · exact rt_3_3
-  · exact rt_3_4
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_4_0 : frtd 0x400000000000000000000000000000000000000 0 s5_0 = false := by decide +kernel
+lemma rt_4_0 : frtd 0x400000000000000000000000000000000000000 0 0 FF = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_4_1 : frtd 0x400000000000000000000000000000000000000 0 s5_1 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_4_2 : frtd 0x400000000000000000000000000000000000000 0 s5_2 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_4_3 : frtd 0x400000000000000000000000000000000000000 0 s5_3 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_4_4 : frtd 0x400000000000000000000000000000000000000 0 s5_4 = false := by decide +kernel
+lemma rt_4_1 : frtd 0x400000000000000000000000000000000000000 0 1 FF = false := by decide +kernel
 lemma rt_4 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x400000000000000000000000000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_5) (Or.inl rfl) m2_5_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_5, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_1) (Or.inr rfl) m2_1_cov ?_
+  intro d1 hd1 H2 hH; simp only [m2_1, List.mem_singleton] at hH; subst hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1; rcases hd1 with rfl | rfl
   · exact rt_4_0
   · exact rt_4_1
-  · exact rt_4_2
-  · exact rt_4_3
-  · exact rt_4_4
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_5_0 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_0 = false := by decide +kernel
+lemma rt_5_0_0 : frtd 0x1000000000000000000000000000000000000000000000000 0 0 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_5_1 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_1 = false := by decide +kernel
+lemma rt_5_0_1 : frtd 0x1000000000000000000000000000000000000000000000000 0 0 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_5_2 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_2 = false := by decide +kernel
+lemma rt_5_0_2 : frtd 0x1000000000000000000000000000000000000000000000000 0 0 s3_2 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_5_3 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_3 = false := by decide +kernel
+lemma rt_5_1_0 : frtd 0x1000000000000000000000000000000000000000000000000 0 1 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_5_4 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_4 = false := by decide +kernel
+lemma rt_5_1_1 : frtd 0x1000000000000000000000000000000000000000000000000 0 1 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_5_5 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_5 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_5_6 : frtd 0x1000000000000000000000000000000000000000000000000 0 s7_6 = false := by decide +kernel
+lemma rt_5_1_2 : frtd 0x1000000000000000000000000000000000000000000000000 0 1 s3_2 = false := by decide +kernel
 lemma rt_5 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x1000000000000000000000000000000000000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_7) (Or.inl rfl) m2_7_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_7, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact rt_5_0
-  · exact rt_5_1
-  · exact rt_5_2
-  · exact rt_5_3
-  · exact rt_5_4
-  · exact rt_5_5
-  · exact rt_5_6
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_3) (Or.inr rfl) m2_3_cov ?_
+  intro d1 hd1 H2 hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1
+  simp only [m2_3, List.mem_cons, List.not_mem_nil, or_false] at hH
+  rcases hd1 with rfl | rfl <;> rcases hH with rfl | rfl | rfl
+  · exact rt_5_0_0
+  · exact rt_5_0_1
+  · exact rt_5_0_2
+  · exact rt_5_1_0
+  · exact rt_5_1_1
+  · exact rt_5_1_2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_6_0 : frtd 0x10000000000000000000000000000000000000000000 0 s7_0 = false := by decide +kernel
+lemma rt_6_0_0 : frtd 0x10000000000000000000000000000000000000000000 0 0 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_6_1 : frtd 0x10000000000000000000000000000000000000000000 0 s7_1 = false := by decide +kernel
+lemma rt_6_0_1 : frtd 0x10000000000000000000000000000000000000000000 0 0 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_6_2 : frtd 0x10000000000000000000000000000000000000000000 0 s7_2 = false := by decide +kernel
+lemma rt_6_0_2 : frtd 0x10000000000000000000000000000000000000000000 0 0 s3_2 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_6_3 : frtd 0x10000000000000000000000000000000000000000000 0 s7_3 = false := by decide +kernel
+lemma rt_6_1_0 : frtd 0x10000000000000000000000000000000000000000000 0 1 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_6_4 : frtd 0x10000000000000000000000000000000000000000000 0 s7_4 = false := by decide +kernel
+lemma rt_6_1_1 : frtd 0x10000000000000000000000000000000000000000000 0 1 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_6_5 : frtd 0x10000000000000000000000000000000000000000000 0 s7_5 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_6_6 : frtd 0x10000000000000000000000000000000000000000000 0 s7_6 = false := by decide +kernel
+lemma rt_6_1_2 : frtd 0x10000000000000000000000000000000000000000000 0 1 s3_2 = false := by decide +kernel
 lemma rt_6 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x10000000000000000000000000000000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_7) (Or.inl rfl) m2_7_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_7, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact rt_6_0
-  · exact rt_6_1
-  · exact rt_6_2
-  · exact rt_6_3
-  · exact rt_6_4
-  · exact rt_6_5
-  · exact rt_6_6
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_3) (Or.inr rfl) m2_3_cov ?_
+  intro d1 hd1 H2 hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1
+  simp only [m2_3, List.mem_cons, List.not_mem_nil, or_false] at hH
+  rcases hd1 with rfl | rfl <;> rcases hH with rfl | rfl | rfl
+  · exact rt_6_0_0
+  · exact rt_6_0_1
+  · exact rt_6_0_2
+  · exact rt_6_1_0
+  · exact rt_6_1_1
+  · exact rt_6_1_2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_7_0 : frtd 0x4000000 0 s7_0 = false := by decide +kernel
+lemma rt_7_0_0 : frtd 0x4000000 0 0 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_7_1 : frtd 0x4000000 0 s7_1 = false := by decide +kernel
+lemma rt_7_0_1 : frtd 0x4000000 0 0 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_7_2 : frtd 0x4000000 0 s7_2 = false := by decide +kernel
+lemma rt_7_0_2 : frtd 0x4000000 0 0 s3_2 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_7_3 : frtd 0x4000000 0 s7_3 = false := by decide +kernel
+lemma rt_7_1_0 : frtd 0x4000000 0 1 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_7_4 : frtd 0x4000000 0 s7_4 = false := by decide +kernel
+lemma rt_7_1_1 : frtd 0x4000000 0 1 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_7_5 : frtd 0x4000000 0 s7_5 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_7_6 : frtd 0x4000000 0 s7_6 = false := by decide +kernel
+lemma rt_7_1_2 : frtd 0x4000000 0 1 s3_2 = false := by decide +kernel
 lemma rt_7 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x4000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_7) (Or.inl rfl) m2_7_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_7, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact rt_7_0
-  · exact rt_7_1
-  · exact rt_7_2
-  · exact rt_7_3
-  · exact rt_7_4
-  · exact rt_7_5
-  · exact rt_7_6
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_3) (Or.inr rfl) m2_3_cov ?_
+  intro d1 hd1 H2 hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1
+  simp only [m2_3, List.mem_cons, List.not_mem_nil, or_false] at hH
+  rcases hd1 with rfl | rfl <;> rcases hH with rfl | rfl | rfl
+  · exact rt_7_0_0
+  · exact rt_7_0_1
+  · exact rt_7_0_2
+  · exact rt_7_1_0
+  · exact rt_7_1_1
+  · exact rt_7_1_2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_8_0 : frtd 0x400000000000000000000000000000000000000000 0 s11_0 = false := by decide +kernel
+lemma rt_8_0_0 : frtd 0x400000000000000000000000000000000000000000 0 0 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_8_1 : frtd 0x400000000000000000000000000000000000000000 0 s11_1 = false := by decide +kernel
+lemma rt_8_0_1 : frtd 0x400000000000000000000000000000000000000000 0 0 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_8_2 : frtd 0x400000000000000000000000000000000000000000 0 s11_2 = false := by decide +kernel
+lemma rt_8_0_2 : frtd 0x400000000000000000000000000000000000000000 0 0 s3_2 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_8_3 : frtd 0x400000000000000000000000000000000000000000 0 s11_3 = false := by decide +kernel
+lemma rt_8_1_0 : frtd 0x400000000000000000000000000000000000000000 0 1 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_8_4 : frtd 0x400000000000000000000000000000000000000000 0 s11_4 = false := by decide +kernel
+lemma rt_8_1_1 : frtd 0x400000000000000000000000000000000000000000 0 1 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_8_5 : frtd 0x400000000000000000000000000000000000000000 0 s11_5 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_8_6 : frtd 0x400000000000000000000000000000000000000000 0 s11_6 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_8_7 : frtd 0x400000000000000000000000000000000000000000 0 s11_7 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_8_8 : frtd 0x400000000000000000000000000000000000000000 0 s11_8 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_8_9 : frtd 0x400000000000000000000000000000000000000000 0 s11_9 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_8_10 : frtd 0x400000000000000000000000000000000000000000 0 s11_10 = false := by decide +kernel
+lemma rt_8_1_2 : frtd 0x400000000000000000000000000000000000000000 0 1 s3_2 = false := by decide +kernel
 lemma rt_8 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x400000000000000000000000000000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_11) (Or.inl rfl) m2_11_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_11, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact rt_8_0
-  · exact rt_8_1
-  · exact rt_8_2
-  · exact rt_8_3
-  · exact rt_8_4
-  · exact rt_8_5
-  · exact rt_8_6
-  · exact rt_8_7
-  · exact rt_8_8
-  · exact rt_8_9
-  · exact rt_8_10
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_3) (Or.inr rfl) m2_3_cov ?_
+  intro d1 hd1 H2 hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1
+  simp only [m2_3, List.mem_cons, List.not_mem_nil, or_false] at hH
+  rcases hd1 with rfl | rfl <;> rcases hH with rfl | rfl | rfl
+  · exact rt_8_0_0
+  · exact rt_8_0_1
+  · exact rt_8_0_2
+  · exact rt_8_1_0
+  · exact rt_8_1_1
+  · exact rt_8_1_2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_9_0 : frtd 0x4000000000000000000 0 s11_0 = false := by decide +kernel
+lemma rt_9_0_0 : frtd 0x4000000000000000000 0 0 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_9_1 : frtd 0x4000000000000000000 0 s11_1 = false := by decide +kernel
+lemma rt_9_0_1 : frtd 0x4000000000000000000 0 0 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_9_2 : frtd 0x4000000000000000000 0 s11_2 = false := by decide +kernel
+lemma rt_9_0_2 : frtd 0x4000000000000000000 0 0 s3_2 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_9_3 : frtd 0x4000000000000000000 0 s11_3 = false := by decide +kernel
+lemma rt_9_1_0 : frtd 0x4000000000000000000 0 1 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_9_4 : frtd 0x4000000000000000000 0 s11_4 = false := by decide +kernel
+lemma rt_9_1_1 : frtd 0x4000000000000000000 0 1 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_9_5 : frtd 0x4000000000000000000 0 s11_5 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_9_6 : frtd 0x4000000000000000000 0 s11_6 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_9_7 : frtd 0x4000000000000000000 0 s11_7 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_9_8 : frtd 0x4000000000000000000 0 s11_8 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_9_9 : frtd 0x4000000000000000000 0 s11_9 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_9_10 : frtd 0x4000000000000000000 0 s11_10 = false := by decide +kernel
+lemma rt_9_1_2 : frtd 0x4000000000000000000 0 1 s3_2 = false := by decide +kernel
 lemma rt_9 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x4000000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_11) (Or.inl rfl) m2_11_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_11, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact rt_9_0
-  · exact rt_9_1
-  · exact rt_9_2
-  · exact rt_9_3
-  · exact rt_9_4
-  · exact rt_9_5
-  · exact rt_9_6
-  · exact rt_9_7
-  · exact rt_9_8
-  · exact rt_9_9
-  · exact rt_9_10
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_3) (Or.inr rfl) m2_3_cov ?_
+  intro d1 hd1 H2 hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1
+  simp only [m2_3, List.mem_cons, List.not_mem_nil, or_false] at hH
+  rcases hd1 with rfl | rfl <;> rcases hH with rfl | rfl | rfl
+  · exact rt_9_0_0
+  · exact rt_9_0_1
+  · exact rt_9_0_2
+  · exact rt_9_1_0
+  · exact rt_9_1_1
+  · exact rt_9_1_2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_10_0 : frtd 0x10000000000000000000000000000000 0 s11_0 = false := by decide +kernel
+lemma rt_10_0_0 : frtd 0x10000000000000000000000000000000 0 0 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_10_1 : frtd 0x10000000000000000000000000000000 0 s11_1 = false := by decide +kernel
+lemma rt_10_0_1 : frtd 0x10000000000000000000000000000000 0 0 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_10_2 : frtd 0x10000000000000000000000000000000 0 s11_2 = false := by decide +kernel
+lemma rt_10_0_2 : frtd 0x10000000000000000000000000000000 0 0 s3_2 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_10_3 : frtd 0x10000000000000000000000000000000 0 s11_3 = false := by decide +kernel
+lemma rt_10_1_0 : frtd 0x10000000000000000000000000000000 0 1 s3_0 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_10_4 : frtd 0x10000000000000000000000000000000 0 s11_4 = false := by decide +kernel
+lemma rt_10_1_1 : frtd 0x10000000000000000000000000000000 0 1 s3_1 = false := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma rt_10_5 : frtd 0x10000000000000000000000000000000 0 s11_5 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_10_6 : frtd 0x10000000000000000000000000000000 0 s11_6 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_10_7 : frtd 0x10000000000000000000000000000000 0 s11_7 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_10_8 : frtd 0x10000000000000000000000000000000 0 s11_8 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_10_9 : frtd 0x10000000000000000000000000000000 0 s11_9 = false := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma rt_10_10 : frtd 0x10000000000000000000000000000000 0 s11_10 = false := by decide +kernel
+lemma rt_10_1_2 : frtd 0x10000000000000000000000000000000 0 1 s3_2 = false := by decide +kernel
 lemma rt_10 : BinarySearch.chk [] (pr G1 0) 0 15 1 0x10000000000000000000000000000000 0 = false := by
-  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [2]) (M2 := m2_11) (Or.inl rfl) m2_11_cov ?_
-  intro d1 hd1 H2 hH; simp only [List.mem_singleton] at hd1; subst hd1
-  simp only [m2_11, List.mem_cons, List.not_mem_nil, or_false] at hH; rcases hH with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
-  · exact rt_10_0
-  · exact rt_10_1
-  · exact rt_10_2
-  · exact rt_10_3
-  · exact rt_10_4
-  · exact rt_10_5
-  · exact rt_10_6
-  · exact rt_10_7
-  · exact rt_10_8
-  · exact rt_10_9
-  · exact rt_10_10
+  refine BinarySearch.chk_of_chk2D ctx_rt_ok (D := [0, 1]) (M2 := m2_3) (Or.inr rfl) m2_3_cov ?_
+  intro d1 hd1 H2 hH
+  simp only [List.mem_cons, List.not_mem_nil, or_false] at hd1
+  simp only [m2_3, List.mem_cons, List.not_mem_nil, or_false] at hH
+  rcases hd1 with rfl | rfl <;> rcases hH with rfl | rfl | rfl
+  · exact rt_10_0_0
+  · exact rt_10_0_1
+  · exact rt_10_0_2
+  · exact rt_10_1_0
+  · exact rt_10_1_1
+  · exact rt_10_1_2
 def firstCases : List (ℕ × ℕ) := [(0x0,1),(0x40000,0),(0x4000000000000000,0),(0x400000000000000000,0),(0x400000000000000000000000000000000000000,0),(0x1000000000000000000000000000000000000000000000000,0),(0x10000000000000000000000000000000000000000000,0),(0x4000000,0),(0x400000000000000000000000000000000000000000,0),(0x4000000000000000000,0),(0x10000000000000000000000000000000,0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
